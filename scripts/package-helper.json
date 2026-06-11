@@ -1,0 +1,9 @@
+{
+  "name": "molecule-collab-3d-setup-helper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "stub-wasm": "node scripts/create-stub-wasm.mjs",
+    "setup": "npm install && node scripts/create-stub-wasm.mjs"
+  }
+}

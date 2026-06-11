@@ -1,0 +1,6 @@
+{"ts":"2026-06-11T13:36:51.196Z","uptime":29.2,"source":"client","clientId":"sb7f8lmg","event":"connect:start","time":1781185011191,"sessionId":"s_0dedy3pgkelz"}
+{"ts":"2026-06-11T13:36:51.218Z","uptime":29.2,"source":"client","clientId":"sb7f8lmg","event":"connect:success","socketId":"89RKSgf52iofJT0VAAAB","time":1781185011210,"prevUserId":"","sessionId":"s_0dedy3pgkelz","isReconnect":false,"hadRoomBefore":false}
+{"ts":"2026-06-11T13:36:51.219Z","uptime":29.2,"source":"client","clientId":"sb7f8lmg","event":"setupListeners:called","count":1,"socketId":"89RKSgf52iofJT0VAAAB"}
+{"ts":"2026-06-11T13:36:51.220Z","uptime":29.2,"source":"client","clientId":"sb7f8lmg","event":"room:join:start","requestedRoomId":"bugfix_test","userName":"User_A","socketId":"89RKSgf52iofJT0VAAAB","sessionId":"s_0dedy3pgkelz"}
+{"ts":"2026-06-11T13:36:51.221Z","uptime":29.2,"source":"client","clientId":"sb7f8lmg","event":"room:join:response","success":true,"roomId":"3ffb03a3","isHost":true,"socketId":"89RKSgf52iofJT0VAAAB","sessionId":"s_0dedy3pgkelz"}
+{"ts":"2026-06-11T13:36:51.222Z","uptime":29.2,"source":"client","clientId":"sb7f8lmg","event":"room:state:rx","count":1,"hasMolecule":false,"hasMoleculeMeta":false,"moleculeAtoms":0,"payloadBytes":219,"userCount":1,"userIds":"89RKSgf52iofJT0VAAAB"}

@@ -1,0 +1,22 @@
+{
+  "targets": {
+    "debug": {
+      "optimizeLevel": 0,
+      "shrinkLevel": 0,
+      "debug": true
+    },
+    "release": {
+      "optimizeLevel": 3,
+      "shrinkLevel": 2,
+      "converge": true,
+      "noAssert": true
+    }
+  },
+  "options": {
+    "bindings": "esm",
+    "runtime": "stub",
+    "importMemory": true,
+    "initialMemory": 32,
+    "maximumMemory": 256
+  }
+}

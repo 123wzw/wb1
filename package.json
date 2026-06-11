@@ -1,0 +1,26 @@
+{
+  "name": "molecule-collab-3d",
+  "version": "1.0.0",
+  "description": "3D分子结构实时协作展示工具",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client",
+    "wasm"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/create-stub-wasm.mjs",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm --workspace server run dev",
+    "dev:client": "npm --workspace client run dev",
+    "build:wasm": "npm --workspace wasm run build",
+    "build": "npm run build:wasm && npm --workspace client run build && npm --workspace server run build",
+    "start": "npm --workspace server run start",
+    "stub:wasm": "node scripts/create-stub-wasm.mjs",
+    "test:server": "npm --workspace server run build",
+    "test:client": "npm --workspace client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
